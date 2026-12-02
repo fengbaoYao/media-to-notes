@@ -1,0 +1,192 @@
+
+=== files/root/.hermes/downloads/qishui/transcribe_song.py (2 处)
+  14: os.environ["HF_HOME"] = "/root/.hermes/whisper-models/models"
+  23: download_root="/root/.hermes/whisper-models/models",
+
+=== files/root/.hermes/scripts/dl_watchdog.sh (4 处)
+  4: STATE=/root/.hermes/tmp/dl_collection
+  5: WORK="/home/your-user/笔记/视频转写工作区/深度学习"
+  6: VAULT="/home/your-user/笔记/Ai和我的学习笔记/视频/深度学习合集"
+  7: CORRECT=/root/.hermes/skills/hermes/video/scripts/correct_transcripts.py
+
+=== files/root/.hermes/scripts/transcribe_en.py (1 处)
+  29: HF = os.environ.setdefault("HF_HOME", "/root/.hermes/whisper-models/models")
+
+=== files/root/.hermes/scripts/watch_jqg_jiang.sh (3 处)
+  5: W="/home/your-user/笔记/视频转写工作区/AI炼金术_蒋冠军"
+  8: STATE="/root/.hermes/tmp/watch_${BASENAME}.state"
+  10: mkdir -p /root/.hermes/tmp
+
+=== files/root/.hermes/scripts/watch_podcast_today.sh (4 处)
+  3: W="/home/your-user/笔记/视频转写工作区/乱翻书_Today"
+  4: STATE="/root/.hermes/tmp/watch_乱翻书_Today.state"
+  5: PIDFILE="/root/.hermes/tmp/watch_乱翻书_Today.pid"
+  7: mkdir -p /root/.hermes/tmp
+
+=== files/root/.hermes/scripts/xhs_transcribe_watchdog.sh (5 处)
+  3: W="/home/your-user/笔记/视频转写工作区/斯坦福2026秋季课"
+  4: STAMP="/root/.hermes/tmp/.transcribe_done_stamp"
+  13: prev=$(cat /root/.hermes/tmp/.transcribe_snap 2>/dev/null || echo "")
+  14: if [ "$snap" = "$prev" ] && [ -n "$(find /root/.hermes/tmp/.transcribe_snap -mmin +25 2>/dev/null)" ]; then
+  18: echo "$snap" > /root/.hermes/tmp/.transcribe_snap
+
+=== files/root/.hermes/skills/hermes/video/scripts/correct_transcripts.py (2 处)
+  36: ENV_FILE = '/root/.hermes/.env'
+  228: ap.add_argument('--episodes', default='/root/.hermes/tmp/dl_collection/episodes.json')
+
+=== files/root/.hermes/skills/hermes/video/scripts/douyin_collection.py (3 处)
+  32: sys.path.insert(0, '/root/.hermes')
+  37: STATE_FILE = os.environ.get('DOUYIN_STATE_FILE', '/root/.hermes/video_download/douyin_state.json')
+  202: out = Path(args.manifest or '/root/.hermes/tmp/collection_manifest.json')
+
+=== files/root/.hermes/skills/hermes/video/scripts/douyin_user_posts.py (3 处)
+  23: sys.path.insert(0, '/root/.hermes')
+  28: STATE_FILE = os.environ.get('DOUYIN_STATE_FILE', '/root/.hermes/video_download/douyin_state.json')
+  197: out = Path(args.manifest or '/root/.hermes/tmp/user_posts_manifest.json')
+
+=== files/root/.hermes/skills/hermes/video/scripts/download_and_transcribe.py (7 处)
+  30: sys.path.insert(0, '/root/.hermes/workflows')
+  31: sys.path.insert(0, '/root/.hermes')
+  40: DOWNLOAD_DIR = Path('/root/.hermes/downloads')
+  41: OUTPUT_BASE = Path('/home/your-user/笔记/视频转写工作区')
+  63: state_file = '/root/.hermes/video_download/douyin_state.json'
+  97: os.environ['HF_HOME'] = '/root/.hermes/whisper-models/models'
+  104: download_root='/root/.hermes/whisper-models/models')
+
+=== files/root/.hermes/skills/hermes/video/scripts/notes_from_transcripts.py (5 处)
+  6: --src-dir  "/home/your-user/笔记/Ai和我的学习笔记/视频/深度学习合集" \
+  7: --out      "/home/your-user/笔记/Ai和我的学习笔记/视频/深度学习合集_笔记版" \
+  8: --episodes /root/.hermes/tmp/dl_collection/episodes.json \
+  29: ENV_FILE = '/root/.hermes/.env'
+  215: ap.add_argument('--episodes', default='/root/.hermes/tmp/dl_collection/episodes.json')
+
+=== files/root/.hermes/skills/hermes/video/scripts/notes_model_version.py (5 处)
+  7: --frames-dir /root/.hermes/tmp/ep05_slides2 \
+  8: --captions   /root/.hermes/tmp/ep05_captions.json        # 可选：帧号→画面描述（有则更准） \
+  11: --meta /root/.hermes/tmp/ep05_meta.json \
+  12: [--web-images /root/.hermes/tmp/ep05_web.json] \
+  34: ENV_FILE = '/root/.hermes/.env'
+
+=== files/root/.hermes/skills/hermes/video/scripts/refresh_douyin_cookies.py (1 处)
+  36: NAS_PATH = "/root/.hermes/video_download/douyin_state.json"
+
+=== files/root/.hermes/skills/hermes/video/scripts/transcribe_batch.sh (5 处)
+  9: #     "/home/your-user/抖音视频/深度学习" \
+  10: #     "/home/your-user/笔记/视频转写工作区/深度学习" medium
+  22: #   HF_HOME          whisper 模型缓存（默认 /root/.hermes/whisper-models/models）
+  34: SCRIPT="/root/.hermes/skills/hermes/video-transcribe/scripts/transcribe_nas.py"
+  35: export HF_HOME="${HF_HOME:-/root/.hermes/whisper-models/models}"
+
+=== files/root/.hermes/skills/hermes/video/scripts/x_notes_zh.py (2 处)
+  16: ENV_FILE = "/root/.hermes/.env"
+  220: sys.exit("缺少 DEEPSEEK_API_KEY（/root/.hermes/.env）")
+
+=== files/root/.hermes/skills/hermes/video/scripts/x_video_shard.py (2 处)
+  8: os.environ["HF_HOME"] = "/root/.hermes/whisper-models/models"
+  20: download_root="/root/.hermes/whisper-models/models", cpu_threads=threads)
+
+=== files/root/.hermes/skills/hermes/video/scripts/x_video_shard_run.sh (1 处)
+  18: nohup python3.11 /root/.hermes/tmp/x_shard_one.py "$VIDEO" "$OUT/_shard${IDX}.json" "$IDX" "$S" "$E" 2 >> "$OUT/_shard${IDX}.log" &
+
+=== files/root/.hermes/skills/hermes/video/scripts/xhs_download.py (3 处)
+  24: STATE = '/root/.hermes/xhs_state.json'
+  96: ap.add_argument('--out', default='/root/.hermes/downloads')
+  115: out = '/root/.hermes/tmp/xhs_probe_head.bin'
+
+=== files/root/.hermes/skills/hermes/video/scripts/xhs_make_state.py (2 处)
+  5: python3.11 xhs_make_state.py --cookie "a1=xxx; web_session=yyy; ..." [--out /root/.hermes/xhs_state.json]
+  36: ap.add_argument('--out', default='/root/.hermes/xhs_state.json')
+
+=== files/root/.hermes/skills/hermes/video-transcribe/scripts/transcribe_nas.py (2 处)
+  10: HF_HOME          — whisper model cache dir (default: /root/.hermes/whisper-models/models)
+  52: hf_home = os.environ.get("HF_HOME", "/root/.hermes/whisper-models/models")
+
+=== files/root/.hermes/skills/media/podcast-download-transcribe/scripts/podcast_notes_zh.py (2 处)
+  22: ENV_FILE = "/root/.hermes/.env"
+  223: sys.exit("缺少 DEEPSEEK_API_KEY（/root/.hermes/.env）")
+
+=== files/root/.hermes/skills/media/podcast-download-transcribe/scripts/transcribe_en.py (2 处)
+  17: HF_HOME           默认 /root/.hermes/whisper-models/models
+  34: HF = os.environ.setdefault("HF_HOME", "/root/.hermes/whisper-models/models")
+
+=== files/root/.hermes/skills/media/podcast-download-transcribe/templates/watch_transcribe.sh (3 处)
+  15: W="/home/your-user/笔记/视频转写工作区/<短名>"   # 工作区
+  18: STATE="/root/.hermes/tmp/watch_${BASENAME}.state"
+  20: mkdir -p /root/.hermes/tmp
+
+=== files/root/.hermes/sync_files.py (2 处)
+  8: 状态存储在 SQLite 中（/root/.hermes/sync_files.db），每次同步后更新。
+  35: DEFAULT_VAULT = "/home/your-user/笔记/Ai和我的学习笔记"
+
+=== files/root/.hermes/workflows/copy_note_to_vault.sh (2 处)
+  6: WORK_DIR="/home/your-user/笔记/视频转写工作区"
+  7: VAULT_VIDEO_DIR="/home/your-user/笔记/Ai和我的学习笔记/视频"
+
+=== files/root/.hermes/workflows/cron_download_transcribe.py (8 处)
+  6: sys.path.insert(0, '/root/.hermes/workflows')
+  7: sys.path.insert(0, '/root/.hermes')
+  15: DOWNLOAD_DIR = Path('/root/.hermes/downloads')
+  16: OUTPUT_BASE = Path('/home/your-user/笔记/视频转写工作区')
+  20: LOG = Path('/root/.hermes/workflows/cron_job.log')
+  28: async with DouYinDownloader(state_file='/root/.hermes/video_download/douyin_state.json') as dl:
+  62: os.environ['HF_HOME'] = '/root/.hermes/whisper-models/models'
+  69: download_root='/root/.hermes/whisper-models/models')
+
+=== files/root/.hermes/workflows/cron_read_transcript.py (1 处)
+  5: output_base = Path("/home/your-user/笔记/视频转写工作区")
+
+=== files/root/.hermes/workflows/cron_transcribe_only.py (5 处)
+  6: os.environ['HF_HOME'] = '/root/.hermes/whisper-models/models'
+  9: DOWNLOAD_DIR = Path('/root/.hermes/downloads')
+  10: OUTPUT_BASE = Path('/home/your-user/笔记/视频转写工作区')
+  13: VAULT_DIR = Path('/home/your-user/笔记/Ai和我的学习笔记')
+  58: download_root='/root/.hermes/whisper-models/models')
+
+=== files/root/.hermes/workflows/douyin_download_images.py (3 处)
+  17: sys.path.insert(0, '/root/.hermes/workflows')
+  18: sys.path.insert(0, '/root/.hermes')
+  28: state_file = '/root/.hermes/video_download/douyin_state.json'
+
+=== files/root/.hermes/workflows/douyin_download_only.py (4 处)
+  14: sys.path.insert(0, '/root/.hermes/workflows')
+  15: sys.path.insert(0, '/root/.hermes')
+  21: DOWNLOAD_DIR = Path(os.environ.get('DOWNLOAD_DIR', '/root/.hermes/downloads'))
+  35: state_file = '/root/.hermes/video_download/douyin_state.json'
+
+=== files/root/.hermes/workflows/douyin_pipeline.sh (3 处)
+  7: PIPELINE_SCRIPT="/root/.hermes/workflows/video_pipeline.py"
+  8: export HERMES_DATA_ROOT="${HERMES_DATA_ROOT:-/root/.hermes}"
+  20: echo "   /root/.hermes/workflows/copy_note_to_vault.sh"
+
+=== files/root/.hermes/workflows/download_claude_video.py (7 处)
+  4: sys.path.insert(0, '/root/.hermes/workflows')
+  5: sys.path.insert(0, '/root/.hermes')
+  13: DOWNLOAD_DIR = Path('/root/.hermes/downloads')
+  14: OUTPUT_BASE = Path('/home/your-user/笔记/视频转写工作区')
+  18: async with DouYinDownloader(state_file='/root/.hermes/video_download/douyin_state.json') as dl:
+  41: os.environ['HF_HOME'] = '/root/.hermes/whisper-models/models'
+  44: model = WhisperModel('large-v3', device='cpu', compute_type='int8', local_files_only=True, download_root='/root/.hermes/whisper-models/models')
+
+=== files/root/.hermes/workflows/download_new_video.py (7 处)
+  4: sys.path.insert(0, '/root/.hermes/workflows')
+  5: sys.path.insert(0, '/root/.hermes')
+  13: DOWNLOAD_DIR = Path('/root/.hermes/downloads')
+  14: OUTPUT_BASE = Path('/home/your-user/笔记/视频转写工作区')
+  18: async with DouYinDownloader(state_file='/root/.hermes/video_download/douyin_state.json') as dl:
+  41: os.environ['HF_HOME'] = '/root/.hermes/whisper-models/models'
+  44: model = WhisperModel('large-v3', device='cpu', compute_type='int8', local_files_only=True, download_root='/root/.hermes/whisper-models/models')
+
+=== files/root/.hermes/workflows/video_pipeline.py (5 处)
+  60: DATA_ROOT = Path(os.environ.get("HERMES_DATA_ROOT", "/root/.hermes"))
+  61: NOTES_DIR = Path("/home/your-user/笔记/视频转写工作区")
+  64: TRANSCRIBE_SCRIPT = "/root/.hermes/skills/hermes/video-transcribe/scripts/transcribe_nas.py"
+  73: _HERMES_ROOT = _SCRIPT_DIR.parent          # /root/.hermes 或 ~/.hermes
+  255: "HF_HOME": "/root/.hermes/whisper-models/models",
+
+=== files/usr/local/bin/copy_note_to_vault.sh (2 处)
+  5: WORKSPACE="/home/your-user/笔记/视频转写工作区"
+  6: VAULT="/home/your-user/笔记/Ai和我的学习笔记/视频"
+
+=== files/usr/local/bin/sync-notes.sh (2 处)
+  9: LOCAL_VAULT="/home/your-user/笔记/Ai和我的学习笔记"
+  13: SYNC_ENGINE="/root/.hermes/sync_files.py"

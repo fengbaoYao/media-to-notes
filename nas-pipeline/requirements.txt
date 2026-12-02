@@ -1,0 +1,25 @@
+# 转写系统 Python 依赖（NAS 实测版本，2026-12-02）
+# 安装：pip3 install -r requirements.txt --break-system-packages
+# 原因：本机是 Debian 12 PEP 668 环境，且必须用系统 Python 3.11
+#      —— venv 里 PyAV 的 libavformat 缺失，转写会直接崩。
+
+# --- 核心：Whisper 推理（版本强绑定，别随意升级）---
+faster-whisper==1.2.1
+ctranslate2==4.7.1
+tokenizers==0.23.1
+onnxruntime==1.25.1        # Silero VAD
+av==17.0.1                 # PyAV：直接解 mp4/m4a，不调 ffmpeg
+numpy==1.24.2
+
+# --- 下载 / 抓直链 ---
+httpx==0.23.3
+playwright==1.59.0
+
+# --- 七牛 Kodo 同步（sync_files.py 直接 import boto3）---
+boto3==1.43.4
+
+# --- 抽帧后处理 ---
+pillow==9.4.0
+
+# --- 可选 ---
+# browser_cookie3        # 仅 Mac 侧导出抖音 cookie 用，NAS 上不需要

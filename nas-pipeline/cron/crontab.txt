@@ -1,0 +1,12 @@
+# 系统级 crontab（root）
+# 安装：crontab -l > /root/crontab.bak.$(date +%s) 2>/dev/null; crontab cron/crontab.txt
+# 查看：crontab -l
+
+# Obsidian vault ↔ 七牛 Kodo 双向同步（3-way merge）+ 视频笔记拍平推送
+0 0 * * * /usr/local/bin/sync-notes.sh
+
+# 说明：
+# - sync-notes.sh 内部会调 /root/.hermes/sync_files.py，日志写 /var/log/sync-notes.log
+# - 转写任务本身不挂在 crontab 上，走 Hermes cron 的 no_agent 看门狗（见 hermes-cron.md）
+# - 若新机器没有 logrotate 规则，建议加一条：
+#   /etc/logrotate.d/sync-notes  →  /var/log/sync-notes.log { weekly rotate 4 compress missingok }

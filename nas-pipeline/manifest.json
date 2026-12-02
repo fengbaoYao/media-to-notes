@@ -1,0 +1,470 @@
+[
+  {
+    "target": "docs/NAS转写管线说明.md",
+    "source": "/home/风暴把我吹起来啦/笔记/NAS转写管线说明.md",
+    "bytes": 16017,
+    "sha256": "2a12dd65eceee4768a432a6b03fc9cdfd3c84216dd683e60de6621c3fd1452d7"
+  },
+  {
+    "target": "docs/NAS转写系统说明.md",
+    "source": "/home/风暴把我吹起来啦/笔记/NAS转写系统说明.md",
+    "bytes": 28209,
+    "sha256": "65cca3d233506f30ea2479d81eaf47d80ee583f3bfbb7731f6f90b465d78ed92"
+  },
+  {
+    "target": "files/root/.hermes/downloads/qishui/transcribe_song.py",
+    "source": "/root/.hermes/downloads/qishui/transcribe_song.py",
+    "bytes": 1756,
+    "sha256": "93ca0bdf6e73161d51be287eb22f67119b772ec2aa143177b919c13e85e22312"
+  },
+  {
+    "target": "files/root/.hermes/scripts/dl_watchdog.sh",
+    "source": "/root/.hermes/scripts/dl_watchdog.sh",
+    "bytes": 1741,
+    "sha256": "03559a617fc75e7cbe7c88522c38752a832474dd53b25ef9ef3e06d2c1acc3ac"
+  },
+  {
+    "target": "files/root/.hermes/scripts/transcribe_en.py",
+    "source": "/root/.hermes/scripts/transcribe_en.py",
+    "bytes": 3557,
+    "sha256": "500aa69917962039dd73fe9d4238242f41bab0fee6f529cc2adcc93cb2ac333b"
+  },
+  {
+    "target": "files/root/.hermes/scripts/watch_jqg_jiang.sh",
+    "source": "/root/.hermes/scripts/watch_jqg_jiang.sh",
+    "bytes": 1500,
+    "sha256": "864a1d4612d8ed8343d139def5fa5799835f2aecee41a0f314bd783381f5fd26"
+  },
+  {
+    "target": "files/root/.hermes/scripts/watch_podcast_today.sh",
+    "source": "/root/.hermes/scripts/watch_podcast_today.sh",
+    "bytes": 1616,
+    "sha256": "c1d92ec0d314628eff8c553868492dcddf1836b6bf0ab0ebfa2c7a04d395b58b"
+  },
+  {
+    "target": "files/root/.hermes/scripts/xhs_transcribe_watchdog.sh",
+    "source": "/root/.hermes/scripts/xhs_transcribe_watchdog.sh",
+    "bytes": 1718,
+    "sha256": "6c10bcf1b580c1c4e4320e2f2d8e046b95f30e475da5b3352c08dc09306aa4ef"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video-transcribe/scripts/transcribe_nas.py",
+    "source": "/root/.hermes/skills/hermes/video-transcribe/scripts/transcribe_nas.py",
+    "bytes": 5452,
+    "sha256": "9375016e7e675f9d286c926da95c6c115ef26f66fe4de3e8d49b042a654e0aea"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/SKILL.md",
+    "source": "/root/.hermes/skills/hermes/video/SKILL.md",
+    "bytes": 57377,
+    "sha256": "d6e492567c2494b2a6af1009dbda149cf79d24cbc968c7ad233863ee3043d4f5"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/background-process-pitfalls.md",
+    "source": "/root/.hermes/skills/hermes/video/references/background-process-pitfalls.md",
+    "bytes": 5208,
+    "sha256": "4e1948a46ab9bb04a66c46a11f201acce246f9a0f07769788fcb476c614f5f0a"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/cdp-api-fallback.md",
+    "source": "/root/.hermes/skills/hermes/video/references/cdp-api-fallback.md",
+    "bytes": 2511,
+    "sha256": "e006732965d14d6a1022f98db2a2520ba1c7c4bf0b3b2a7684bc3d8702f93026"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/domestic-mirrors.md",
+    "source": "/root/.hermes/skills/hermes/video/references/domestic-mirrors.md",
+    "bytes": 825,
+    "sha256": "06d48b4fb0e46b07e6040c706a124ac0f0be04363d0bd26ae057494eb506b0e4"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/douyin-url-resolution.md",
+    "source": "/root/.hermes/skills/hermes/video/references/douyin-url-resolution.md",
+    "bytes": 2562,
+    "sha256": "fbea0ac22e2b15832fc30afcbfffcd707c72eba41b652f6075ae255582b0e663"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/model-selection-guide.md",
+    "source": "/root/.hermes/skills/hermes/video/references/model-selection-guide.md",
+    "bytes": 2213,
+    "sha256": "706b8bf0894e987a375766d3eae5e47faeace6a0ec00d5f08ac9d9969fbda78a"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/nas-cdp-setup.md",
+    "source": "/root/.hermes/skills/hermes/video/references/nas-cdp-setup.md",
+    "bytes": 2731,
+    "sha256": "344a1a3f9fa34a561b05a1ee131020c3c7f3a6080c0e6f703d7083a9c29fff92"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/nas-direct-transcribe.md",
+    "source": "/root/.hermes/skills/hermes/video/references/nas-direct-transcribe.md",
+    "bytes": 3592,
+    "sha256": "543f362f7b3ad2a9ae255a08c3b2ba3ae8780533081618299ec27dd949341397"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/share-text-url-extraction.md",
+    "source": "/root/.hermes/skills/hermes/video/references/share-text-url-extraction.md",
+    "bytes": 1336,
+    "sha256": "054334ad7e1e2efdd393dd6e9e8e8dabb092b423594b8afb4ac2900e87d5bde8"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/sync-files.md",
+    "source": "/root/.hermes/skills/hermes/video/references/sync-files.md",
+    "bytes": 791,
+    "sha256": "965d0d4d3ed21daa5397c9a80379c0d4591cddb5eea6b134819cdf7815db7bd5"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/whisper-model-loading-debug.md",
+    "source": "/root/.hermes/skills/hermes/video/references/whisper-model-loading-debug.md",
+    "bytes": 3648,
+    "sha256": "868aaf742466183031307b2d20603a78cb8b7c57e57520029fad327cebbba108"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/references/whisper-performance-tuning.md",
+    "source": "/root/.hermes/skills/hermes/video/references/whisper-performance-tuning.md",
+    "bytes": 2536,
+    "sha256": "5fce54d3370e2869fe2c83564a652ba33c41340162a14e816f15d35c5c1c5e8a"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/correct_transcripts.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/correct_transcripts.py",
+    "bytes": 13371,
+    "sha256": "daa0135008f50938b105b1e5db1ccbf42029643e145eafcfecf96bb505e7bbfb"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/douyin_collection.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/douyin_collection.py",
+    "bytes": 11301,
+    "sha256": "a31613b95f7e4023e6d8c53fc831e7df40cbd057a98174628183fdc4bb60d338"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/douyin_user_posts.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/douyin_user_posts.py",
+    "bytes": 10567,
+    "sha256": "ff44225dbcfbdd70c99986ca3b5804767c7e138cb24c9ffde200121f16331b99"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/download_and_transcribe.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/download_and_transcribe.py",
+    "bytes": 8391,
+    "sha256": "669dbc2625526bd749a376e8bd0856d13fe488ed95cd19ca3c413d8ee8768b7f"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/extract_slides.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/extract_slides.py",
+    "bytes": 5264,
+    "sha256": "622fe91f32cc178701b109f17be17d26cc4c7c52203e59e69af9f1465fb3354a"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/notes_from_transcripts.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/notes_from_transcripts.py",
+    "bytes": 15366,
+    "sha256": "25cb9f9cc113589068204e63314224f9beeabb791003cce794bf15340315655b"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/notes_model_version.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/notes_model_version.py",
+    "bytes": 13561,
+    "sha256": "f29c252b35b4f7d9b267ae89df1045cf81d7c094578aed8191bf4eb210581fab"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/refresh_douyin_cookies.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/refresh_douyin_cookies.py",
+    "bytes": 5521,
+    "sha256": "e04edbfa1b90a6caf6473d51dd683b9ac5973092d90dc137288cc588587cb029"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/start-chrome-cdp.sh",
+    "source": "/root/.hermes/skills/hermes/video/scripts/start-chrome-cdp.sh",
+    "bytes": 3407,
+    "sha256": "987729b02f2a34a25c4d38cfa76d74662be46427ac332e0d1ec37d38848d4a65"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/transcribe_batch.sh",
+    "source": "/root/.hermes/skills/hermes/video/scripts/transcribe_batch.sh",
+    "bytes": 3266,
+    "sha256": "d1615dd8b87d04c9f8a3e639359149a5bed5148ed3e59fda6c34aad56d1401e1"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/x_notes_zh.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/x_notes_zh.py",
+    "bytes": 14150,
+    "sha256": "c50ff50a7ca5cfe0a7c4acf0691a08b9bdefd73b729fff4815e0e633cb6b1de7"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/x_video_merge.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/x_video_merge.py",
+    "bytes": 2141,
+    "sha256": "39fa5e30673e188bbcbcbadab01264c50fedea8de7ab0bc26e06254b48ca7675"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/x_video_shard.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/x_video_shard.py",
+    "bytes": 1460,
+    "sha256": "ffaa940799cb6b01233f331b9842124b6af760bdcc37350584a96f45ebefc61c"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/x_video_shard_run.sh",
+    "source": "/root/.hermes/skills/hermes/video/scripts/x_video_shard_run.sh",
+    "bytes": 1009,
+    "sha256": "fcc3d2a824bb65eb189c0d367e93d94886966805ad6a3d9cd332e248440cca51"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/xhs_download.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/xhs_download.py",
+    "bytes": 6919,
+    "sha256": "d5b6df09fee06403172b04d9169917816ae8b02fa30ca32cc14cfb645031d944"
+  },
+  {
+    "target": "files/root/.hermes/skills/hermes/video/scripts/xhs_make_state.py",
+    "source": "/root/.hermes/skills/hermes/video/scripts/xhs_make_state.py",
+    "bytes": 2752,
+    "sha256": "6899493e957e99beff9f7fb8b785bc25f9767c1c7ab16f06b49bc39d0834b06f"
+  },
+  {
+    "target": "files/root/.hermes/skills/media/podcast-download-transcribe/SKILL.md",
+    "source": "/root/.hermes/skills/media/podcast-download-transcribe/SKILL.md",
+    "bytes": 22900,
+    "sha256": "a288b1b7be92e0f732b5b418ea468621094cbfa9f5587962999e2effc4ab631f"
+  },
+  {
+    "target": "files/root/.hermes/skills/media/podcast-download-transcribe/references/nas-whisper-engine.md",
+    "source": "/root/.hermes/skills/media/podcast-download-transcribe/references/nas-whisper-engine.md",
+    "bytes": 4341,
+    "sha256": "36b841150547065750b760d30aac4692da39dde3e4006d476c55737d00856d4b"
+  },
+  {
+    "target": "files/root/.hermes/skills/media/podcast-download-transcribe/references/xiaoyuzhou-download.md",
+    "source": "/root/.hermes/skills/media/podcast-download-transcribe/references/xiaoyuzhou-download.md",
+    "bytes": 4051,
+    "sha256": "978bc373027048455894ae4c637d5b2481d602466a7f56d65c24822b727f134b"
+  },
+  {
+    "target": "files/root/.hermes/skills/media/podcast-download-transcribe/scripts/make_plain_transcript.py",
+    "source": "/root/.hermes/skills/media/podcast-download-transcribe/scripts/make_plain_transcript.py",
+    "bytes": 4920,
+    "sha256": "c729b37b0a3a42c96b2a6d13160282648aa8e13a85aa38de58e18294e20ddd4f"
+  },
+  {
+    "target": "files/root/.hermes/skills/media/podcast-download-transcribe/scripts/merge_taici_paragraphs.py",
+    "source": "/root/.hermes/skills/media/podcast-download-transcribe/scripts/merge_taici_paragraphs.py",
+    "bytes": 5191,
+    "sha256": "f17f2fc41e8d1390526a28f61e914eda5318b3cd63156ba70a87c13bf4102375"
+  },
+  {
+    "target": "files/root/.hermes/skills/media/podcast-download-transcribe/scripts/podcast_notes_zh.py",
+    "source": "/root/.hermes/skills/media/podcast-download-transcribe/scripts/podcast_notes_zh.py",
+    "bytes": 15193,
+    "sha256": "edc0e529baa255222feefa2593bf271b5a1d8fd4068fff67832e5516f509fafc"
+  },
+  {
+    "target": "files/root/.hermes/skills/media/podcast-download-transcribe/scripts/transcribe_en.py",
+    "source": "/root/.hermes/skills/media/podcast-download-transcribe/scripts/transcribe_en.py",
+    "bytes": 4235,
+    "sha256": "a6898a7b71ab2fd01b9e675fa05f3c1ed31989a7e72cece238f0cd74ae3d9643"
+  },
+  {
+    "target": "files/root/.hermes/skills/media/podcast-download-transcribe/templates/watch_transcribe.sh",
+    "source": "/root/.hermes/skills/media/podcast-download-transcribe/templates/watch_transcribe.sh",
+    "bytes": 2246,
+    "sha256": "fada4dbe9aa7deadc2f9e3dbdad6286d2d94bfe9c971afbaf9d0913fac4c0fd7"
+  },
+  {
+    "target": "files/root/.hermes/start-chrome-debug.sh",
+    "source": "/root/.hermes/start-chrome-debug.sh",
+    "bytes": 1093,
+    "sha256": "62fcb5ab743b9883f69f9ea4a4bd0ec83a6988f61fd54e62b63120ca7253bb15"
+  },
+  {
+    "target": "files/root/.hermes/sync_files.py",
+    "source": "/root/.hermes/sync_files.py",
+    "bytes": 31411,
+    "sha256": "7b9e1c5825a18cf0bae43c5b7e9d976f62f37dccd806732ded65abd9a3787389"
+  },
+  {
+    "target": "files/root/.hermes/video_download/__init__.py",
+    "source": "/root/.hermes/video_download/__init__.py",
+    "bytes": 1218,
+    "sha256": "b1e97f70df4680c9f9d327ce5a5eefcae24050648e416c5314c57d0a7b5d0479"
+  },
+  {
+    "target": "files/root/.hermes/video_download/demo_api.py",
+    "source": "/root/.hermes/video_download/demo_api.py",
+    "bytes": 4292,
+    "sha256": "da3154f1bcd2494dd387d79542e563276a37c4badf9e1412271a4baae280052c"
+  },
+  {
+    "target": "files/root/.hermes/video_download/demo_debug.py",
+    "source": "/root/.hermes/video_download/demo_debug.py",
+    "bytes": 3080,
+    "sha256": "ca53289a32f5021cf26818cf4a9e3aba0c33881cc361f96dfdd805187020aeff"
+  },
+  {
+    "target": "files/root/.hermes/video_download/demo_douyin.py",
+    "source": "/root/.hermes/video_download/demo_douyin.py",
+    "bytes": 4936,
+    "sha256": "53b03ff9e9f92a986d822e00ac4594176b8ec7d6ee5d9a48870e93b711c3f770"
+  },
+  {
+    "target": "files/root/.hermes/video_download/demo_downloadable.py",
+    "source": "/root/.hermes/video_download/demo_downloadable.py",
+    "bytes": 8333,
+    "sha256": "767dfd70e864e6b3057e491437c0d6d8d961914d867aaacadeb5fb65f8f04689"
+  },
+  {
+    "target": "files/root/.hermes/video_download/demo_metadata.py",
+    "source": "/root/.hermes/video_download/demo_metadata.py",
+    "bytes": 4663,
+    "sha256": "eccf44525486f6d60d3554f9ebb7ca99503be69f559e20286b9d344152bdfa6b"
+  },
+  {
+    "target": "files/root/.hermes/video_download/demo_selective.py",
+    "source": "/root/.hermes/video_download/demo_selective.py",
+    "bytes": 8983,
+    "sha256": "d1b0a51aabc90b30c95afaefa6f625e8dbb2741d7d89078d64982fdf627d8041"
+  },
+  {
+    "target": "files/root/.hermes/video_download/download_douyin.py",
+    "source": "/root/.hermes/video_download/download_douyin.py",
+    "bytes": 2295,
+    "sha256": "45d131cb56976e306368bd0607f43017605e06abe4e978b91617f7d11eecd491"
+  },
+  {
+    "target": "files/root/.hermes/video_download/download_nas.py",
+    "source": "/root/.hermes/video_download/download_nas.py",
+    "bytes": 4474,
+    "sha256": "09b2d88665657f9f8b972a6dfdc9fb9b76b0ae5157824e6d0ad7530728e6c382"
+  },
+  {
+    "target": "files/root/.hermes/video_download/downloader.py",
+    "source": "/root/.hermes/video_download/downloader.py",
+    "bytes": 7553,
+    "sha256": "86e8b6c0caa527f6d15bc4f00dc6c8ae8faf21b1cfc4073b5093ead5f389b469"
+  },
+  {
+    "target": "files/root/.hermes/video_download/exceptions.py",
+    "source": "/root/.hermes/video_download/exceptions.py",
+    "bytes": 598,
+    "sha256": "bab97a16debb8329595aa19973a61363e5b2931c73c9251ba469ca13b4ed5882"
+  },
+  {
+    "target": "files/root/.hermes/video_download/export_cookies.py",
+    "source": "/root/.hermes/video_download/export_cookies.py",
+    "bytes": 6709,
+    "sha256": "336d4a88d874f5ee2376cd9e00ea930243615a2c35e397cb2bc2cac865436560"
+  },
+  {
+    "target": "files/root/.hermes/video_download/get_quality_options.py",
+    "source": "/root/.hermes/video_download/get_quality_options.py",
+    "bytes": 1716,
+    "sha256": "5c342b20d7f43b37021b5bb9ca39a80fcbd077efcb100ac531c40a9919ef36a1"
+  },
+  {
+    "target": "files/root/.hermes/video_download/models.py",
+    "source": "/root/.hermes/video_download/models.py",
+    "bytes": 3761,
+    "sha256": "fcd2c2c7a3cef0ef3fa4cdf52073eee27986e938ddcf88706f01e81cf539aaca"
+  },
+  {
+    "target": "files/root/.hermes/video_download/platforms/__init__.py",
+    "source": "/root/.hermes/video_download/platforms/__init__.py",
+    "bytes": 96,
+    "sha256": "88472ddd2234bdaed17546b8be6f3feda0c5e50167d04a1e4632390af4a33e56"
+  },
+  {
+    "target": "files/root/.hermes/video_download/platforms/douyin.py",
+    "source": "/root/.hermes/video_download/platforms/douyin.py",
+    "bytes": 7742,
+    "sha256": "6721efa64f500ed83b048bc13189981d6c67b9fa445af23368d6d4d5d7fdc714"
+  },
+  {
+    "target": "files/root/.hermes/video_download/playwright_manager.py",
+    "source": "/root/.hermes/video_download/playwright_manager.py",
+    "bytes": 5194,
+    "sha256": "26e08c6ed861ad6268c161f8117f7076a476c454374ba80583c9df3b762df80a"
+  },
+  {
+    "target": "files/root/.hermes/video_download/select_quality.py",
+    "source": "/root/.hermes/video_download/select_quality.py",
+    "bytes": 3007,
+    "sha256": "4fa5716dcb3ca31c6ec97a67068052294f8752021c98f7ec507845a5ac9a1543"
+  },
+  {
+    "target": "files/root/.hermes/video_download/utils.py",
+    "source": "/root/.hermes/video_download/utils.py",
+    "bytes": 1590,
+    "sha256": "f1c69d3f70f007661c8e3f37ad7de0c2ab1f353009547755672c835095518722"
+  },
+  {
+    "target": "files/root/.hermes/workflows/copy_note_to_vault.sh",
+    "source": "/root/.hermes/workflows/copy_note_to_vault.sh",
+    "bytes": 562,
+    "sha256": "481a70c48c2b01da1b59a1b685948980609508ae2fbb64bd91a60c09ca1ef4fb"
+  },
+  {
+    "target": "files/root/.hermes/workflows/cron_download_transcribe.py",
+    "source": "/root/.hermes/workflows/cron_download_transcribe.py",
+    "bytes": 5861,
+    "sha256": "14853d40bb4b2cf78f0958e0a1dff38677c28554a6562d2e63975b76dca1adc9"
+  },
+  {
+    "target": "files/root/.hermes/workflows/cron_read_transcript.py",
+    "source": "/root/.hermes/workflows/cron_read_transcript.py",
+    "bytes": 765,
+    "sha256": "0208b210d701abff98dc0d8ac93aa5c798915901dc6a13ff5c67e61dd064282d"
+  },
+  {
+    "target": "files/root/.hermes/workflows/cron_transcribe_only.py",
+    "source": "/root/.hermes/workflows/cron_transcribe_only.py",
+    "bytes": 4366,
+    "sha256": "481ab5104546af42754bfc5a6104ab0eca1b736d4911ca44e1d69a677bb48dcd"
+  },
+  {
+    "target": "files/root/.hermes/workflows/douyin_download_images.py",
+    "source": "/root/.hermes/workflows/douyin_download_images.py",
+    "bytes": 3397,
+    "sha256": "7e9948deadcd1c6bc7f84b28470f3f6e3555856d70fabc8f7618d4837cfbc8b1"
+  },
+  {
+    "target": "files/root/.hermes/workflows/douyin_download_only.py",
+    "source": "/root/.hermes/workflows/douyin_download_only.py",
+    "bytes": 2576,
+    "sha256": "32b1885e32e8efeac0766e34e0eb6a72393bcecb9081937edd7735e46a398c8e"
+  },
+  {
+    "target": "files/root/.hermes/workflows/douyin_pipeline.sh",
+    "source": "/root/.hermes/workflows/douyin_pipeline.sh",
+    "bytes": 725,
+    "sha256": "d5fb747ce1e657bf46907a898574fbf54a0c6ede8e116908d7f17ffe8198d3f5"
+  },
+  {
+    "target": "files/root/.hermes/workflows/download_claude_video.py",
+    "source": "/root/.hermes/workflows/download_claude_video.py",
+    "bytes": 4263,
+    "sha256": "762b59aa37d7cde1c12ac868d392ade2eea326d6a9821f660f1e8ccba31b0bad"
+  },
+  {
+    "target": "files/root/.hermes/workflows/download_new_video.py",
+    "source": "/root/.hermes/workflows/download_new_video.py",
+    "bytes": 4315,
+    "sha256": "ef0dc005e3f2d66ec068491c636f983acb58762a2ddc539be198f13afef770fe"
+  },
+  {
+    "target": "files/root/.hermes/workflows/video_pipeline.py",
+    "source": "/root/.hermes/workflows/video_pipeline.py",
+    "bytes": 17308,
+    "sha256": "a0526887d97a0577862eebea4c3df7d998ea99db784e99d4d047ecfdb76ad2c3"
+  },
+  {
+    "target": "files/usr/local/bin/copy_note_to_vault.sh",
+    "source": "/usr/local/bin/copy_note_to_vault.sh",
+    "bytes": 874,
+    "sha256": "b7a82aef8ae1f96d2317730480c3c00cd9d49b56f94d87a496e3e3cd9d6704d2"
+  },
+  {
+    "target": "files/usr/local/bin/sync-notes.sh",
+    "source": "/usr/local/bin/sync-notes.sh",
+    "bytes": 1770,
+    "sha256": "06878495de3038cb480b2642bd442507bbc9f275f6c6f7dc99e201888a7fd3d4"
+  }
+]

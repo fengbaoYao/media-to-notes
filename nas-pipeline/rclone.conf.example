@@ -1,0 +1,13 @@
+[qiniu]
+# 七牛云 Kodo（S3 兼容）。sync_files.py 直接解析这三行，字段名不能改。
+# 凭据获取：七牛控制台 → 密钥管理 → AK/SK；endpoint 见 bucket 所属区域。
+type = s3
+provider = Qiniu
+access_key_id = <七牛 AK>
+secret_access_key = <七牛 SK>
+endpoint = s3-cn-south-1.qiniucs.com
+acl = private
+region = cn-south-1
+
+# 校验：rclone lsd qiniu:nas-transcripts
+# 同步：/usr/local/bin/sync-notes.sh（内部调 /root/.hermes/sync_files.py，3-way merge）
